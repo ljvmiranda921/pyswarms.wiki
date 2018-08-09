@@ -23,9 +23,9 @@ search are included
 - **v.0.2.0**: better `backend` API module for extensibility :heavy_check_mark:
   [PyPI version](https://pypi.org/project/pyswarms/0.2.0/), *Released: June 11,
   2018*
-- **v.0.3.0**: more topologies, `GeneralOptimizer` :hammer:
+- **v.0.3.0**: more topologies, `GeneralOptimizer` :heavy_check_mark:
 - **v.0.4.0**: constrained optimization, better support for first-time
-  contributors, improved governance
+  contributors, improved governance, multiprocessing on single-objective (?) :hammer:
 - **v.0.5.0**: multi-objective optimization, better governance on choosing
   algorithms to prioritize
 - **v.0.6.0**: an `experimental` (working-title) module that contains
@@ -33,11 +33,11 @@ search are included
   approaches.
 
 ## v.2.0.0
-Focus on performance and removal of bottlenecks in implementation. Include
-Cython and GPU support to backend modules if possible.
+Focus on performance and removal of bottlenecks in implementation.
+Improved multiprocessing support for distributed optimization. 
 
 ## v.3.0.0
-Multiprocessing support for distributed optimization. If this project becomes
+Include Cython and GPU support to backend modules if possible. If this project becomes
 large enough, then create a Github organization and transfer ownership there. 
 
 ## v.4.0.0
