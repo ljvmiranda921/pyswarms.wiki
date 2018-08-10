@@ -23,7 +23,7 @@ search are included
 - **v.0.2.0**: better `backend` API module for extensibility :heavy_check_mark:
   [PyPI version](https://pypi.org/project/pyswarms/0.2.0/), *Released: June 11,
   2018*
-- **v.0.3.0**: more topologies, `GeneralOptimizer` :heavy_check_mark:
+- **v.0.3.0**: more topologies, `GeneralOptimizer` :heavy_check_mark: [PyPI version](https://pypi.org/project/pyswarms/), *Released: August 10, 2018* 
 - **v.0.4.0**: constrained optimization, better support for first-time
   contributors, improved governance, multiprocessing on single-objective (?) :hammer:
 - **v.0.5.0**: multi-objective optimization, better governance on choosing
